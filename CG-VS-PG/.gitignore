@@ -1,0 +1,44 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs and runtime files
+*.log
+*.sqlite3
+*.db
+*.pid
+*.pyc
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# Uploaded files and outputs
+uploads/
+results/
+models/
+
+# OS files
+.DS_Store
+Thumbs.db

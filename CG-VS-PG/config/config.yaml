@@ -1,0 +1,33 @@
+# CG vs PG Classification Configuration
+
+data:
+  raw_path: "data/raw"
+  processed_path: "data/processed"
+  features_path: "data/features"
+  models_path: "models"
+  results_path: "results"
+
+classification:
+  test_size: 0.2
+  random_state: 42
+
+deep_learning:
+  image_size: [224, 224]
+  batch_size: 32
+  epochs: 25
+  learning_rate: 0.0001
+  validation_size: 0.15
+  early_stopping_patience: 8
+  reduce_lr_factor: 0.5
+  reduce_lr_patience: 3
+  min_learning_rate: 0.000001
+  dropout_rate: 0.2
+  fine_tune_at: 80
+  model_filename: "mobilenet_v2_cg_pg.keras"
+  metadata_filename: "mobilenet_v2_cg_pg_metadata.json"
+  checkpoint_filename: "mobilenet_v2_cg_pg_checkpoint.keras"
+
+output:
+  save_models: true
+  save_results: true
+  verbose: true
